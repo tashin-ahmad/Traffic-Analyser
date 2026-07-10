@@ -488,7 +488,7 @@ elif page == "ℹ About Project":
     
     col1, col2 = st.columns(2)
     with col1:
-        st.link_button("🐱 Visit GitHub Profile", "https://github.com/tashin-ahmad/Traffic-Analyser.git", use_container_width=True)
+        st.link_button("🐱 Visit GitHub Profile", "www.github.com/tashin-ahmad", use_container_width=True)
     with col2:
        st.link_button("💼 Connect on LinkedIn","https://www.linkedin.com/in/tashin-ahmad-b24040391",use_container_width=True
 )
